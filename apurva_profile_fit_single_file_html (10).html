@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Apurva R. Chavan — Profile & Fit (Turing Labs — AI Engineer Intern)</title>
+  <meta name="description" content="Single‑page profile and role fit for Apurva R. Chavan (Data / ML & Backend Engineer)." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Archivo:wght@600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      /* Neon glass theme */
+      --bg: #0b1220; --ink:#e6e9f5; --muted:#9aa4bf; --line:rgba(255,255,255,.08); --card:rgba(255,255,255,.06);
+      --accent:#7c3aed; --accent2:#06b6d4; --radius:18px; --shadow:0 12px 30px rgba(0,0,0,.35);
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0; padding:0; background:radial-gradient(1200px 800px at 10% -10%, rgba(124,58,237,.25), transparent 60%), radial-gradient(1000px 700px at 100% 0%, rgba(6,182,212,.18), transparent 50%), var(--bg); color:var(--ink); font-family:Inter, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial}
+    a{color:inherit; text-decoration:none}
+    .wrap{max-width:1080px; margin:0 auto; padding:30px}
+    header{display:flex; align-items:center; justify-content:space-between; gap:16px; padding:20px; border-radius:var(--radius); background:linear-gradient(180deg, rgba(255,255,255,.08), rgba(255,255,255,.04)); border:1px solid var(--line); box-shadow:var(--shadow); backdrop-filter: blur(10px)}
+    .brand{display:flex; align-items:center; gap:14px}
+    .avatar{inline-size:60px; block-size:60px; border-radius:16px; display:grid; place-items:center; font-weight:800; color:#fff; background:conic-gradient(from 180deg, var(--accent), var(--accent2), var(--accent)); box-shadow:0 0 0 4px rgba(255,255,255,.06), var(--shadow)}
+    nav{display:flex; gap:10px; flex-wrap:wrap}
+    nav a{border:1px solid var(--line); padding:10px 14px; border-radius:999px; background:rgba(255,255,255,.06); box-shadow:var(--shadow)}
+    h1{font-family:Archivo, system-ui; font-size:44px; line-height:1.1; margin:8px 0 6px}
+    h2{font-family:Archivo, system-ui; font-size:22px; margin:0 0 10px}
+    p{margin:8px 0}
+    .muted{color:var(--muted)}
+    .card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius); padding:22px; box-shadow:var(--shadow); backdrop-filter: blur(10px)}
+    .grid{display:grid; gap:18px}
+    .cols-12{grid-template-columns:repeat(12,1fr)}
+    .span-4{grid-column:span 4}
+    .span-6{grid-column:span 6}
+    .span-8{grid-column:span 8}
+    .stack{display:flex; flex-wrap:wrap; gap:10px}
+    .pill{display:inline-flex; align-items:center; gap:8px; padding:8px 12px; border-radius:999px; border:1px solid var(--line); background:rgba(255,255,255,.06); font-size:14px; box-shadow:var(--shadow)}
+    .btn{display:inline-flex; align-items:center; gap:10px; padding:10px 14px; border-radius:12px; font-weight:700; color:#0b1220; background:linear-gradient(135deg,var(--accent),var(--accent2)); border:1px solid #0000; box-shadow:var(--shadow)}
+    .btn.ghost{background:transparent; color:var(--ink); border:1px solid var(--line)}
+    ul{margin:8px 0 0 18px; line-height:1.7}
+    footer{margin:32px 0 10px; text-align:center; color:var(--muted); font-size:13px}
+    @media (max-width:920px){.cols-12{grid-template-columns:repeat(6,1fr)} .span-8,.span-6,.span-4{grid-column:span 6}}
+
+    /* Projects grid cards */
+    .projects{display:grid; grid-template-columns:repeat(3,1fr); gap:16px}
+    .project{display:flex; flex-direction:column; gap:8px; transition: transform .15s ease, box-shadow .15s ease}
+    .project:hover{transform: translateY(-2px); box-shadow:0 16px 40px rgba(0,0,0,.45)}
+    .project .title{font-weight:700}
+    .project .meta{font-size:13px; color:var(--muted)}
+    @media (max-width:920px){.projects{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="avatar">AR</div>
+        <div>
+          <div style="font-weight:800; letter-spacing:.2px">Apurva Ravikar Chavan</div>
+          <div class="muted" style="font-size:13px">Data Scientist / ML & Backend Engineer</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#work">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#highlights">Highlights</a>
+        <a href="#fit">How I can help</a>
+        <a href="#plan">30‑60‑90</a>
+      </nav>
+    </header>
+    <section class="card" style="margin-top:16px; display:flex; align-items:center; justify-content:space-between; gap:16px">
+      <div>
+        <h2 style="margin:0">AI Engineer Intern — Turing Labs (Stealth Model)</h2>
+        <p class="muted" style="margin:6px 0 0">CPG foundation model • synthetic/novel dataset generation • evaluation of subjective metrics (\"deliciousness\") • knowledge distillation • Python/PyTorch/TensorFlow • FastAPI • AWS/GCP</p>
+      </div>
+      <div class="stack">
+        <span class="pill">Python</span>
+        <span class="pill">PyTorch</span>
+        <span class="pill">TensorFlow</span>
+        <span class="pill">FastAPI</span>
+        <span class="pill">Data Generation</span>
+        <span class="pill">Distillation</span>
+        <span class="pill">Eval Harness</span>
+        <span class="pill">Embeddings</span>
+        <span class="pill">RAG</span>
+        <span class="pill">Postgres</span>
+        <span class="pill">AWS</span>
+        <span class="pill">GCP</span>
+        <span class="pill">Docker</span>
+        <span class="pill">Kubernetes</span>
+      </div>
+    </section>
+    <section id="about" class="card" style="margin-top:16px">
+      <h2>About</h2>
+      <p>I build <strong>end‑to‑end ML systems</strong> for GTM agents: ingest market/person/company signals → normalize/enrich → <strong>embed & retrieve</strong> → <strong>LLM synthesis with guardrails</strong> → serve with evals/observability. Strengths in <strong>embeddings, RAG, ranking</strong> and production backends. I optimize for <strong>reliability, grounding, latency</strong>, and <strong>privacy</strong> so agents stay factual at scale.</p>
+      <div class="stack" style="margin-top:10px">
+        <span class="pill">New Haven, CT (ET)</span>
+        <a class="pill" href="mailto:apurvachavan125@gmail.com">apurvachavan125@gmail.com</a>
+        <a class="pill" href="https://github.com/Apurva1205" target="_blank" rel="noopener">GitHub</a>
+        <a class="pill" href="https://www.linkedin.com/in/apurvachavan125" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </section>
+
+    <section class="grid cols-12" style="margin-top:16px">
+      <div class="span-8 card">
+        <h2>Why Turing Labs</h2>
+        <ul>
+          <li><strong>Impact at scale:</strong> reduce waste and accelerate product R&D for 50k+ CPG products by moving from trial‑and‑error to simulation.</li>
+          <li><strong>Stealth foundation model:</strong> excited to help craft a modality for \"taste\" via novel data generation, signal encoding, and rigorous evals.</li>
+          <li><strong>Science + product:</strong> blend research (distillation, few‑shot, eval metrics) with shippable prototypes that business can trust.</li>
+        </ul>
+      </div>
+      <div class="span-4 card">
+        <h2>Tech match</h2>
+        <ul>
+          <li>Python · PyTorch · TensorFlow</li>
+          <li>FastAPI · Pydantic</li>
+          <li>Embeddings · RAG · Evals</li>
+          <li>Postgres · Redis</li>
+          <li>AWS/GCP · Docker · K8s</li>
+          <li>Dagster/Airflow (comfortable)</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="work" class="card" style="margin-top:16px">
+      <h1>Selected projects</h1>
+      <div class="projects" style="margin-top:10px">
+        <div class="project card">
+          <div class="title">Energy Load Forecasting</div>
+          <div class="meta">Time‑series pipeline · hierarchical features · alerts</div>
+          <p class="muted">End‑to‑end ETL → feature store → forecasting with cached aggregates and anomaly alerts; designed for reliability and cost.</p>
+          <div class="stack">
+            <a class="btn" href="https://github.com/Apurva1205/Time-Series-Forecasting-For-Energy-Consumption" target="_blank" rel="noopener">GitHub →</a>
+          </div>
+        </div>
+        <div class="project card">
+          <div class="title">AI Resume Enhancer</div>
+          <div class="meta">FastAPI · vector search · eval harness</div>
+          <p class="muted">Retrieval + scoring + gap analysis with offline evals — showcases my rigor around metrics and production services.</p>
+          <div class="stack">
+            <a class="btn" href="https://github.com/Apurva1205/AI-RESUME-ENHANCER" target="_blank" rel="noopener">GitHub →</a>
+          </div>
+        </div>
+        <div class="project card">
+          <div class="title">Inventory & Spoilage Modeling (proto)</div>
+          <div class="meta">Stock estimation · decay curves · dashboards</div>
+          <p class="muted">Prototype to estimate on‑hand stock and spoilage using sales + delivery cadence and simple decay functions.</p>
+          <div class="stack">
+            <a class="btn" href="https://github.com/Apurva1205/LLMs-in-Finance" target="_blank" rel="noopener">GitHub →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="grid cols-12" style="margin-top:16px">
+      <div class="span-8 card">
+      <h2>Core skills</h2>
+      <div class="stack">
+        <span class="pill">Data Generation Pipelines</span>
+        <span class="pill">Embedding/Retrieval</span>
+        <span class="pill">Distillation · LoRA</span>
+        <span class="pill">Evaluation Frameworks</span>
+        <span class="pill">FastAPI · Pydantic</span>
+        <span class="pill">Postgres / SQL</span>
+        <span class="pill">AWS · GCP</span>
+        <span class="pill">Docker · Kubernetes</span>
+        <span class="pill">Experiment Tracking</span>
+      </div>
+    </div>
+    </div>
+    <div class="span-4 card">
+      <h2>Working style</h2>
+      <ul>
+        <li>Vertical slice → measure → iterate.</li>
+        <li>Typed contracts, tests, runbooks.</li>
+        <li>Metrics: grounding, win‑rate, latency, cost.</li>
+      </ul>
+    </div>
+    </section>
+
+    <section id="highlights" class="grid cols-12" style="margin-top:16px">
+      <div class="span-6 card">
+        <h2>Highlights</h2>
+        <ul>
+          <li>Built LLM services with <em>golden set</em> evals, structured JSON schemas, and drift monitoring.</li>
+          <li>Designed resilient streaming services with backpressure, retries, and idempotent job design.</li>
+          <li>Clear product instincts: ship vertical slices, instrument, iterate.</li>
+        </ul>
+      </div>
+      <div class="span-6 card">
+        <h2>What you can expect</h2>
+        <ul>
+          <li>Readable code, crisp docs, and automated checks.</li>
+          <li>Latency/SLO focus; dashboards and alerts (tracing, logs, metrics).</li>
+          <li>Privacy‑by‑design and auditability baked in.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="fit" class="card" style="margin-top:16px">
+      <h2>How I can help Turing Labs</h2>
+      <ul>
+        <li><strong>Data engine:</strong> design pipelines to generate structured signals from expert interviews, literature, and sensory panels → normalized feature store.</li>
+        <li><strong>Eval of subjective metrics:</strong> define \"deliciousness\" proxies via paired comparisons, Bradley–Terry models, and human‑in‑the‑loop review.</li>
+        <li><strong>Modeling:</strong> prototype embedding spaces for ingredients/recipes; train few‑shot predictors; distill expert policies into compact models.</li>
+        <li><strong>Guardrails:</strong> uncertainty estimates, out‑of‑domain detection, and attribution to source data to keep results decision‑grade.</li>
+        <li><strong>Productization:</strong> FastAPI services with typed contracts, eval dashboards, and batch/online inference on AWS/GCP.</li>
+      </ul>
+    </section>
+
+    <section id="plan" class="grid cols-12" style="margin-top:16px">
+      <div class="span-8 card">
+        <h2>30‑60‑90 plan</h2>
+        <ol>
+          <li><strong>Days 1‑10:</strong> understand current data sources & assumptions; bootstrap a <em>golden set</em> with human ratings; define eval metrics (pairwise accuracy, calibration).</li>
+          <li><strong>Days 11‑30:</strong> ship a minimal data‑gen pipeline (ingest → normalize → features); baseline embedding space; build offline eval harness + dashboards.</li>
+          <li><strong>Days 31‑60:</strong> prototype distillation from expert rules; iterate on few‑shot learners; expose a typed FastAPI endpoint with CI/CD and tracing.</li>
+        </ol>
+      </div>
+      <div class="span-4 card">
+        <h2>Tooling I’d use</h2>
+        <ul>
+          <li>PyTorch · TensorFlow</li>
+          <li>FastAPI · Pydantic</li>
+          <li>FAISS/OpenSearch (as needed)</li>
+          <li>Postgres · Redis</li>
+          <li>AWS/GCP · Docker · Kubernetes</li>
+          <li>Weights & Biases · pytest</li>
+        </ul>
+      </div>
+    </section>
+
+    <footer>
+      <div>© <span id="y"></span> Apurva R. Chavan · Single‑file HTML</div>
+    </footer>
+  </div>
+  <script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+</body>
+</html>
